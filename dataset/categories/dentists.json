@@ -1,0 +1,61 @@
+{
+ "slug": "dentists",
+ "voice": {
+  "tone": "peer_clinical",
+  "vocab_allowed": [
+   "fluoride varnish",
+   "caries"
+  ],
+  "vocab_taboo": [
+   "cure",
+   "guaranteed",
+   "100% safe"
+  ]
+ },
+ "offer_catalog": [
+  {
+   "title": "Dental Cleaning @ ₹299",
+   "value": "299"
+  },
+  {
+   "title": "Teeth Whitening @ ₹1,499",
+   "value": "1499"
+  }
+ ],
+ "peer_stats": {
+  "avg_rating": 4.4,
+  "avg_reviews": 62,
+  "avg_ctr": 0.03,
+  "scope": "delhi_solo_practices"
+ },
+ "digest": [
+  {
+   "id": "d_2026W17_jida_fluoride",
+   "kind": "research",
+   "title": "3-mo fluoride recall cuts caries recurrence 38% better than 6-mo",
+   "source": "JIDA Oct 2026, p.14",
+   "trial_n": 2100,
+   "patient_segment": "high_risk_adults",
+   "summary": "..."
+  }
+ ],
+ "seasonal_beats": [
+  {
+   "month_range": "Nov-Feb",
+   "note": "exam-stress bruxism spike"
+  }
+ ],
+ "trend_signals": [
+  {
+   "query": "clear aligners delhi",
+   "delta_yoy": 0.62,
+   "segment_age": "28-45"
+  }
+ ],
+ "patient_content_library": [
+  {
+   "id": "pc_001",
+   "title": "3 things your teeth tell you about your heart"
+  }
+ ]
+}

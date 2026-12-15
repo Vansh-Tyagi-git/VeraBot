@@ -1,0 +1,27 @@
+{
+ "slug": "salons",
+ "voice": {
+  "tone": "warm_practical",
+  "vocab_taboo": [
+   "guaranteed results"
+  ]
+ },
+ "offer_catalog": [
+  {
+   "title": "Haircut @ ₹99"
+  }
+ ],
+ "peer_stats": {
+  "avg_rating": 4.5,
+  "avg_reviews": 120,
+  "avg_ctr": 0.035
+ },
+ "digest": [],
+ "seasonal_beats": [
+  {
+   "month_range": "Oct-Nov",
+   "note": "wedding season"
+  }
+ ],
+ "trend_signals": []
+}

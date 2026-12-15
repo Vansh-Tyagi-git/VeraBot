@@ -1,0 +1,34 @@
+{
+ "customers": [
+  {
+   "customer_id": "c_001_priya",
+   "merchant_id": "m_001_drmeera",
+   "identity": {
+    "name": "Priya",
+    "language_pref": "hi-en mix"
+   },
+   "relationship": {
+    "first_visit": "2025-11-04",
+    "last_visit": "2026-05-12",
+    "visits_total": 4,
+    "services_received": [
+     "cleaning",
+     "cleaning",
+     "whitening",
+     "cleaning"
+    ]
+   },
+   "state": "lapsed_soft",
+   "preferences": {
+    "preferred_slots": "weekday_evening"
+   },
+   "consent": {
+    "opted_in_at": "2025-11-04",
+    "scope": [
+     "recall_reminders",
+     "appointment_reminders"
+    ]
+   }
+  }
+ ]
+}

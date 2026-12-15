@@ -1,0 +1,105 @@
+{
+ "merchants": [
+  {
+   "merchant_id": "m_001_drmeera",
+   "category_slug": "dentists",
+   "identity": {
+    "name": "Dr. Meera's Dental Clinic",
+    "owner_first_name": "Meera",
+    "city": "Delhi",
+    "locality": "Lajpat Nagar",
+    "verified": true,
+    "languages": [
+     "en",
+     "hi"
+    ]
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 82
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 2410,
+    "calls": 18,
+    "directions": 45,
+    "ctr": 0.021,
+    "delta_7d": {
+     "views_pct": 0.18,
+     "calls_pct": -0.05
+    }
+   },
+   "offers": [
+    {
+     "id": "o1",
+     "title": "Dental Cleaning @ ₹299",
+     "status": "active"
+    },
+    {
+     "id": "o2",
+     "title": "Deep Cleaning @ ₹499",
+     "status": "expired"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "total_unique_ytd": 540,
+    "lapsed_180d_plus": 78,
+    "retention_6mo_pct": 0.38
+   },
+   "signals": [
+    "stale_posts:22d",
+    "ctr_below_peer_median",
+    "high_risk_adult_cohort"
+   ]
+  },
+  {
+   "merchant_id": "m_002_studio11",
+   "category_slug": "salons",
+   "identity": {
+    "name": "Studio11 Family Salon",
+    "owner_first_name": "Priya",
+    "city": "Hyderabad",
+    "locality": "Banjara Hills",
+    "verified": true,
+    "languages": [
+     "en",
+     "hi"
+    ]
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Basic",
+    "days_remaining": 9
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 5120,
+    "calls": 61,
+    "directions": 88,
+    "ctr": 0.041,
+    "delta_7d": {
+     "views_pct": 0.28,
+     "calls_pct": 0.1
+    }
+   },
+   "offers": [
+    {
+     "id": "o3",
+     "title": "Haircut @ ₹99",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "total_unique_ytd": 900,
+    "lapsed_180d_plus": 140,
+    "retention_6mo_pct": 0.44
+   },
+   "signals": [
+    "dormant:16d"
+   ]
+  }
+ ]
+}

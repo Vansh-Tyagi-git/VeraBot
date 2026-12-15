@@ -1,0 +1,95 @@
+{
+ "triggers": [
+  {
+   "id": "trg_research",
+   "scope": "merchant",
+   "kind": "research_digest",
+   "source": "external",
+   "merchant_id": "m_001_drmeera",
+   "payload": {
+    "category": "dentists",
+    "top_item_id": "d_2026W17_jida_fluoride"
+   },
+   "urgency": 2,
+   "suppression_key": "research:dentists:2026-W17",
+   "expires_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "trg_recall",
+   "scope": "customer",
+   "kind": "recall_due",
+   "source": "internal",
+   "merchant_id": "m_001_drmeera",
+   "customer_id": "c_001_priya",
+   "payload": {
+    "service_due": "cleaning",
+    "last_visit": "2026-05-12",
+    "slots": [
+     "Wed 6 Nov, 6pm",
+     "Thu 7 Nov, 5pm"
+    ]
+   },
+   "urgency": 3,
+   "suppression_key": "recall:c_001_priya:2026-11",
+   "expires_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "trg_spike",
+   "scope": "merchant",
+   "kind": "perf_spike",
+   "source": "internal",
+   "merchant_id": "m_002_studio11",
+   "payload": {
+    "metric": "views",
+    "delta_pct": 0.28,
+    "window": "yesterday vs avg"
+   },
+   "urgency": 3,
+   "suppression_key": "spike:m2",
+   "expires_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "trg_dip",
+   "scope": "merchant",
+   "kind": "perf_dip",
+   "source": "internal",
+   "merchant_id": "m_001_drmeera",
+   "payload": {
+    "metric": "calls",
+    "delta_pct": -0.4,
+    "window": "week-over-week"
+   },
+   "urgency": 4,
+   "suppression_key": "dip:m1",
+   "expires_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "trg_diwali",
+   "scope": "merchant",
+   "kind": "festival_upcoming",
+   "source": "external",
+   "merchant_id": "m_002_studio11",
+   "payload": {
+    "festival": "Diwali",
+    "days_until": 4
+   },
+   "urgency": 3,
+   "suppression_key": "fest:diwali",
+   "expires_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "trg_old",
+   "scope": "merchant",
+   "kind": "weather_heatwave",
+   "source": "external",
+   "merchant_id": "m_002_studio11",
+   "payload": {
+    "temp_c": 42,
+    "city": "Hyderabad"
+   },
+   "urgency": 2,
+   "suppression_key": "heat:1",
+   "expires_at": "2020-01-01T00:00:00Z"
+  }
+ ]
+}
